@@ -14,7 +14,7 @@ export default defineConfig({
   server: {
     host: '0.0.0.0', // Makes Vite accessible from outside the container
     port: 5173,
-    strictPort: true, // Fails if port is already in use
+    strictPort: false, // Fails if port is already in use
     watch: {
       usePolling: true, // Necessary for hot reload in Docker
     },
